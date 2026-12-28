@@ -1,0 +1,7 @@
+LoqClock is licensed under the GNU General Public License, version 3 (GPL-3.0-only).
+See LICENSE for the complete terms.
+
+Third-party dependency: GRDB.swift 7.10.0, Copyright (C) 2015-2025 Gwendal Roué,
+under the MIT License. Its full notice is reproduced in LICENSES/GRDB-MIT.txt.
+GRDB.swift is resolved through Swift Package Manager, rather than vendored.
+The exact revision is recorded in Package.resolved.

@@ -1,0 +1,24 @@
+.DS_Store
+DerivedData/
+.build/
+Artifacts/
+xcuserdata/
+*.xcuserstate
+
+# Local databases, backups, user exports and credentials
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.dmg
+*.app/
+*.p12
+*.p8
+*.pem
+*.key
+.env
+.env.*
+LoqClock-Test/
